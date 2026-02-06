@@ -1,0 +1,580 @@
+@import url('https://fonts.googleapis.com/css2?family=Martel+Sans:wght@200;300;400;600;700;800;900&display=swap');
+
+* {
+    padding: 0;
+    margin: 0;
+    font-family: 'poppins', sans-serif;
+}
+
+body {
+    background-color: black;
+}
+
+.main {
+    background-image: url("Netflix/IMAGE1.jpg");
+    background-position: center center;
+    background-repeat: no-repeat;
+    background-size: max(1200px, 100vw);
+    height: 70vh;
+    position: relative;
+}
+
+.main .box {
+    height: 70vh;
+    width: 100%;
+    opacity: 0.69;
+    background-color: #1005052b;
+    position: absolute;
+    top: 0;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    max-width: 60vw;
+    margin: auto;
+    justify-content: space-between;
+    height: 62px;
+}
+nav img {
+    color: red;
+    width: 130px;
+    position: relative;
+    z-index: 10;
+}
+
+nav button {
+    position: relative;
+    z-index: 10;
+}
+
+.hero {
+    font-family: "Martel Sans", sans-serif;
+    height: calc(100% - 62px);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: white;
+    font-weight: 900;
+    font-size: larger;
+    gap: 15px;
+    padding: 0 25px;
+}
+
+.hero> :nth-child(1) {
+    font-family: "Poppins", sans-serif;
+    font-weight: bolder;
+    color: #ffffff;
+    font-size: 48px;
+    text-align: center;
+}
+
+.hero> :nth-child(2) {
+    font-weight: 400;
+    font-size: 24px;
+    text-align: center;
+}
+
+.hero> :nth-child(3) {
+    font-weight: 400;
+    font-size: 20px;
+    text-align: center;
+}
+
+.separation {
+    height: 7px;
+    background-color: rgb(84, 80, 80);
+}
+
+.btn {
+
+    background-color: rgba(248, 243, 243, 0.021);
+    padding: 3px 8px;
+    border: 1px solid white;
+    border-radius: 4px;
+}
+
+.btn-red {
+    background-color: red;
+    color: white;
+    padding: 3px 24px;
+    font-size: 20px;
+    border-radius: 4px;
+}
+
+.hero-buttons {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    border-color: #ffffff;
+    color: white;
+}
+
+.main input {
+    padding: 7px 101px 8px 14px;
+    font-size: 12px;
+    color: white;
+    border-radius: 4px;
+    background-color: rgba(24, 24, 24, 0.7);
+    border: 1px solid rgb(245, 244, 235);
+}
+
+.btn-red-sm {
+    background-color: red;
+    color: white;
+    height: 21px;
+}
+
+.eng {
+    background-color: rgba(248, 243, 243, 0.021);
+    color: white;
+
+    border: 1px solid white;
+    border-radius: 4px;
+    height: 20px;
+    width: 60px;
+}
+
+.box h1 {
+    padding-left: 50px;
+    padding-top: 10px;
+    color: #ffffff;
+}
+
+
+.box button {
+   justify-content: center;
+    align-items: center;
+    height: 40px;
+    width: 80px;
+    background-color: rgb(52, 51, 51);
+    color: #ffffff;
+    margin-left: 50px;
+    margin-top: 10px;
+}
+
+.top {
+    flex-direction: row;
+    position: relative;
+    display: flex;
+    color: #ffffff;
+    font-size: 100px;
+    margin-top: 20px;
+}
+
+#box1 {
+    background-image: url("Netflix/kalki.webp");
+    height: 300px;
+    width: 300px;
+    margin-left: 50px;
+    display: flex;
+    background-size: cover;
+    border-radius: 0.5rem;
+    border: 2px solid rgba(119, 115, 115, 0.911);
+}
+
+#box2 {
+    background-image: url("Netflix/2.webp");
+    height: 300px;
+    width: 300px;
+    margin-left: 20px;
+    display: flex;
+    background-size: cover;
+    border-radius: 0.5rem;
+    border: 2px solid rgba(119, 115, 115, 0.911);
+}
+
+#box3 {
+    background-image: url("Netflix/3.webp");
+    height: 300px;
+    width: 300px;
+    margin-left: 20px;
+    display: flex;
+    background-size: cover;
+    border-radius: 0.5rem;
+    border: 2px solid rgba(119, 115, 115, 0.911);
+}
+
+#box4 {
+    background-image: url("Netflix/4.webp");
+    height: 300px;
+    width: 300px;
+    margin-left: 20px;
+    display: flex;
+    background-size: cover;
+    border-radius: 0.5rem;
+    border: 2px solid rgba(119, 115, 115, 0.911);
+}
+
+#box5 {
+    background-image: url("Netflix/5.webp");
+    height: 300px;
+    width: 300px;
+    margin-left: 20px;
+    margin-right: 50px;
+    display: flex;
+    background-size: cover;
+    flex-direction: column;
+    border-radius: 0.5rem;
+    border: 2px solid rgba(119, 115, 115, 0.911);
+}
+
+.top span {
+    color: rgb(167, 18, 18);
+}
+
+.join {
+    color: white;
+    margin-left: 50px;
+   font-style: poppins, sans-serif;
+    margin-top: 10px;
+}
+
+.boxes {
+    flex-direction: row;
+    position: relative;
+    display: flex;
+    color: #ffffff;
+    margin-top: 20px;
+}
+
+#one {
+    height: 250px;
+    width: 334px;
+    border: 2px solid white;
+    background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+    border-radius: 1rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-left: 50px;
+    text-align: center;
+}
+
+#two {
+    height: 250px;
+    width: 334px;
+    border: 2px solid white;
+    background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+    border-radius: 1rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+    text-align: center;
+}
+
+#three {
+    height: 250px;
+    width: 334px;
+    border: 2px solid white;
+    background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+    border-radius: 1rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+    text-align: center;
+}
+
+#four {
+    height: 250px;
+    width: 334px;
+    border: 2px solid white;
+    background: linear-gradient(149deg, #192247 0%, #210e17 96.86%);
+    border-radius: 1rem;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-left: 20px;
+    margin-right: 50px;
+    text-align: center;
+}
+
+.boxes h1 {
+    font-size: 20px;
+    padding-left: 10px;
+    padding-top: 10px;
+}
+
+.boxes h4 {
+    padding-left: 15px;
+    padding-top: 20px;
+    color: grey;
+}
+
+.feq h1{
+    color: white;
+    margin-left: 60px;
+    margin-top: 20px;
+}
+
+.box1{
+  
+    height:80px;
+    margin-right: 50px;
+    border: 1px solid;
+    margin-left: 50px;
+    background-color: rgb(45, 45, 45);
+    margin-top: 10px;    
+}
+
+.box1 span{
+    color: white;
+    font: inherit;
+    font-size: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 30px;
+    margin-left: 30px;
+}
+
+.restart h1{
+    text-align: center;
+    color: white;
+    margin-left: 50px;
+    margin-right: 50px;
+    font-size: 24px;
+    margin-top: 20px;
+}
+
+.last{
+    align-content: center;
+    margin-bottom: 20px;
+    margin-left: 50px;
+}
+
+.last input{
+    color: white;
+    border-radius: 4px;
+    background-color: rgba(24, 24, 24, 0.7);
+    border: 1px solid rgb(245, 244, 235);
+    height: 60px;
+    width: 300px;
+    margin-left: 250px;
+    margin-top: 20px;   
+}
+
+.newbtn{
+    color: white;
+    background-color: red;
+    height: 60px;
+    width:210px ;
+    border: 1px solid rgb(245, 244, 235);
+    border-radius: 2px;
+    margin-top: 20px;   
+}
+
+footer{
+    color: white;
+    max-width: 60vw;
+    margin: auto;
+    padding: 14px;
+}
+
+.questions{
+    padding: 34px 0;
+}
+
+.footer{
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    color: white;   
+}
+
+.footer a{
+    text-decoration: none;
+    color: white;
+    font-size: 14px;
+}
+
+.footer-item{
+    display: flex;
+    flex-direction: column;
+    gap: 23px;
+}
+
+/*Responsive*/
+
+/* Tablets (max-width: 1024px) */
+@media (max-width: 1024px) {
+
+    nav {
+        max-width: 90vw;
+    }
+
+    .hero > :nth-child(1) {
+        font-size: 36px;
+    }
+
+    .hero > :nth-child(2) {
+        font-size: 20px;
+    }
+
+    .hero > :nth-child(3) {
+        font-size: 16px;
+    }
+
+    .top {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    #box1, #box2, #box3, #box4, #box5 {
+        margin: 0;
+    }
+
+    .boxes {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 20px;
+    }
+
+    #one, #two, #three, #four {
+        margin: 0;
+    }
+
+    .last input {
+        margin-left: 0;
+    }
+}
+
+
+/* Mobiles (max-width: 768px) */
+@media (max-width: 768px) {
+
+    .main {
+        height: auto;
+        padding-bottom: 40px;
+    }
+
+    .main .box {
+        height: 100%;
+    }
+
+    nav {
+        max-width: 95vw;
+    }
+
+    nav img {
+        width: 100px;
+    }
+
+    .hero {
+        gap: 10px;
+    }
+
+    .hero > :nth-child(1) {
+        font-size: 28px;
+    }
+
+    .hero > :nth-child(2) {
+        font-size: 18px;
+    }
+
+    .hero > :nth-child(3) {
+        font-size: 14px;
+    }
+
+    .hero-buttons {
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .main input {
+        width: 90%;
+        padding: 10px;
+    }
+
+    .btn-red {
+        width: 90%;
+        text-align: center;
+    }
+
+    .top {
+        flex-direction: column;
+        align-items: center;
+        font-size: 60px;
+    }
+
+    #box1, #box2, #box3, #box4, #box5 {
+        width: 90%;
+        height: 250px;
+        margin: 0;
+    }
+
+    .join {
+        margin-left: 0;
+        text-align: center;
+    }
+
+    .boxes {
+        flex-direction: column;
+        align-items: center;
+    }
+
+    #one, #two, #three, #four {
+        width: 90%;
+        margin: 0;
+    }
+
+    .box1 {
+        margin-left: 20px;
+        margin-right: 20px;
+        height: auto;
+        padding-bottom: 20px;
+    }
+
+    .box1 span {
+        font-size: 16px;
+    }
+
+    .last {
+        text-align: center;
+        margin-left: 0;
+    }
+
+    .last input {
+        width: 90%;
+        margin-left: 0;
+    }
+
+    .newbtn {
+        width: 90%;
+    }
+
+    footer {
+        max-width: 90vw;
+    }
+
+    .footer {
+        grid-template-columns: 1fr 1fr;
+        gap: 20px;
+    }
+}
+
+
+/* Small Mobiles (max-width: 480px) */
+@media (max-width: 480px) {
+
+    .hero > :nth-child(1) {
+        font-size: 22px;
+    }
+
+    .hero > :nth-child(2) {
+        font-size: 16px;
+    }
+
+    .hero > :nth-child(3) {
+        font-size: 13px;
+    }
+
+    .footer {
+        grid-template-columns: 1fr;
+    }
+}
+
